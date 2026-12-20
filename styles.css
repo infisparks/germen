@@ -2651,24 +2651,25 @@ ul {
     transform: translateY(-1px);
   }
 
-  /* Hero Desktop — Editorial layout with Hannover sketch + bottom dark strip */
+  /* Hero Desktop — Perfectly centered on ANY desktop/ultrawide monitor */
   .hero {
     min-height: calc(100svh - 82px);
-    padding-block: clamp(16px, 2.4svh, 28px) clamp(20px, 2.6svh, 30px);
+    padding-block: clamp(20px, 4svh, 48px);
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: center;
+    align-items: center;
     position: relative;
   }
 
   .hero-grid {
-    flex: 1;
+    flex: none;
     width: 100%;
     position: relative;
     display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: clamp(24px, 3.5vw, 52px);
-    align-items: end;
+    grid-template-columns: 1.04fr 0.96fr;
+    gap: clamp(28px, 3.5vw, 56px);
+    align-items: center;
     padding-bottom: 0;
   }
 
@@ -2676,8 +2677,7 @@ ul {
     position: relative;
     z-index: 3;
     align-self: center;
-    padding-top: clamp(30px, 5.5svh, 64px);
-    padding-bottom: clamp(10px, 2svh, 24px);
+    padding: 0;
   }
 
   .hero-content .eyebrow-row {
@@ -2765,14 +2765,14 @@ ul {
     max-width: 450px;
   }
 
-  /* Hannover New Town Hall etching — 100% clear of portrait, centered cleanly */
+  /* Hannover New Town Hall etching — scales & stays centered on all monitors */
   .hero-desktop-sketch {
     display: block;
     position: absolute;
-    left: 39%;
+    left: 44%;
     bottom: 0;
-    transform: translateX(-10%);
-    width: clamp(230px, 20vw, 285px);
+    transform: translateX(-30%);
+    width: clamp(220px, 19vw, 275px);
     height: auto;
     mix-blend-mode: multiply;
     opacity: 0.9;
@@ -2784,8 +2784,8 @@ ul {
   .portrait-stage {
     position: relative;
     margin: 0;
-    width: min(100%, 495px, 68svh);
-    max-width: 520px;
+    width: min(100%, 540px, 68svh);
+    max-width: 560px;
     justify-self: end;
     align-self: end;
     z-index: 2;
