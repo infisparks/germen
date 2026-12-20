@@ -9,7 +9,7 @@
   <!-- Editorial serif & clean geometric sans-serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -142,36 +142,56 @@
          ================================================================ -->
     <section class="band band-white section-pad" id="about" aria-labelledby="about-heading">
       <div class="container">
-        <div class="eyebrow-row compact">
-          <div class="eyebrow-left">
-            <span class="lime-dot" aria-hidden="true"></span>
-            <span>02 — ABOUT ELIAS</span>
-          </div>
-          <span class="eyebrow-right">HORBACH HANNOVER</span>
-        </div>
-
-        <div class="about-layout">
-          <div class="about-heading-col">
-            <h2 id="about-heading" class="section-heading">
-              Honest advice, built for <em>real life.</em>
-            </h2>
-            <div class="about-highlight-card">
-              <span class="highlight-kicker">Based in Hannover</span>
-              <p>Rathenaustraße 13/14 · Online consultations across Germany in DE &amp; EN.</p>
+        <div class="about-v2-grid">
+          <!-- Photo Column -->
+          <div class="about-media-col">
+            <div class="about-photo-stage">
+              <div class="about-photo-frame">
+                <picture>
+                  <source media="(min-width: 900px)" srcset="assets/about-pc.webp" width="960" height="1200" />
+                  <img
+                    src="assets/about-mobile.webp"
+                    alt="Elias Reiter presenting financial planning concepts in Hannover"
+                    width="960"
+                    height="679"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
             </div>
           </div>
 
-          <div class="about-text-col">
+          <!-- Content Column -->
+          <div class="about-copy-col">
+            <div class="about-eyebrow">
+              <span class="lime-dash" aria-hidden="true"></span>
+              <span>02 / ABOUT ELIAS</span>
+            </div>
+
+            <h2 id="about-heading" class="about-v2-heading">
+              A little about me.
+              <span class="about-heading-line-2">
+                And how I can
+                <span class="underline-word">
+                  <em>help.</em>
+                  <svg class="brush-underline about-underline" viewBox="0 0 180 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M4 15.5C46 4.5 112 3.5 176 11" stroke="#CFE30B" stroke-width="3.4" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </span>
+            </h2>
+
             <p class="lead-p">
               Most people don’t avoid financial planning because they don’t care—they avoid it because the industry makes simple decisions feel overwhelming.
             </p>
 
             <div class="collapsible-copy" data-collapsed-mobile="true">
-              <p>
+              <p class="about-body-p">
                 As a financial advisor with HORBACH in Hannover, I help you cut through product jargon, compare options objectively, and build a cohesive plan for your income, protection, investing, and retirement.
               </p>
-              <p>
-                Whether you’re signing your first employment contract, starting a family, entering civil service, or planning long-term wealth, you’ll always leave our conversations knowing <em>what</em> you have, <em>why</em> it matters, and <em>what to do next</em>.
+              <p class="about-body-p">
+                Whether you’re signing your first contract, entering civil service, or planning long-term wealth, you’ll always know <em>what</em> you have, <em>why</em> it matters, and <em>what to do next</em>.
               </p>
             </div>
 
@@ -182,146 +202,259 @@
               </svg>
             </button>
 
-            <div class="stats-row">
-              <div class="stat">
-                <strong>20 min</strong>
-                <span>Free intro call</span>
+            <div class="about-signature" aria-hidden="true">Elias Reiter</div>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+                    <circle cx="12" cy="11" r="2.2" fill="#CFE30B" stroke="#0A1120" stroke-width="1.3" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Hannover, Germany</strong>
+                  <span>Rathenaustraße 13/14 &amp; online</span>
+                </div>
               </div>
-              <div class="stat">
-                <strong>100%</strong>
-                <span>Plain language</span>
+
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="3.5" fill="#CFE30B" stroke="#0A1120" stroke-width="1.3" />
+                    <path d="M5 19.5c0-3.2 3.1-5.5 7-5.5s7 2.3 7 5.5" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Personal financial planning</strong>
+                  <span>Tailored to your life stage</span>
+                </div>
               </div>
-              <div class="stat">
-                <strong>DE / EN</strong>
-                <span>Bilingual advice</span>
+
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+                    <circle cx="12" cy="11.5" r="2.2" fill="#CFE30B" stroke="none" />
+                    <path d="M9.8 11.7l1.5 1.5 3-3" stroke="#0A1120" stroke-width="1.4" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Investments &amp; insurance</strong>
+                  <span>Clear, objective comparison</span>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="6" height="6" rx="1.2" fill="#CFE30B" stroke="#0A1120" stroke-width="1.3" />
+                    <rect x="14" y="4" width="6" height="6" rx="1.2" />
+                    <rect x="4" y="14" width="6" height="6" rx="1.2" />
+                    <rect x="14" y="14" width="6" height="6" rx="1.2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>HORBACH network</strong>
+                  <span>Access to vetted providers</span>
+                </div>
               </div>
             </div>
+
+            <button type="button" class="cta-pill about-cta open-booking">
+              <span class="cta-label">Get to know me</span>
+              <span class="cta-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
-         03. FINANCIAL SERVICES (Ivory) — Numbered 01–06 interactive cards
+         03. MY SERVICES (Ivory) — Exact 3×2 Desktop / 2×3 Mobile Grid
          ================================================================ -->
-    <section class="band band-ivory section-pad" id="services" aria-labelledby="services-heading">
+    <section class="band band-ivory section-pad services-v2-section" id="services" aria-labelledby="services-heading">
       <div class="container">
-        <div class="eyebrow-row compact">
-          <div class="eyebrow-left">
-            <span class="lime-dot" aria-hidden="true"></span>
-            <span>03 — FINANCIAL SERVICES</span>
+        <div class="services-v2-header">
+          <div>
+            <div class="about-eyebrow">
+              <span class="lime-dash" aria-hidden="true"></span>
+              <span>03 / MY SERVICES</span>
+            </div>
+            <h2 id="services-heading" class="services-v2-heading">
+              Financial solutions.
+              <span class="services-heading-line-2">
+                <em>Built around</em>
+                <span class="underline-word">
+                  <em>you.</em>
+                  <svg class="brush-underline services-underline" viewBox="0 0 180 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M4 15.5C46 4.5 112 3.5 176 11" stroke="#CFE30B" stroke-width="3.6" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </span>
+            </h2>
           </div>
-          <span class="eyebrow-right">01 — 06</span>
-        </div>
 
-        <div class="section-header-split">
-          <h2 id="services-heading" class="section-heading">
-            Everything in your financial life, <em>aligned.</em>
-          </h2>
-          <p class="section-sub">
-            Select any area below to explore what we cover—and how it fits into your overall strategy.
+          <p class="services-v2-sub">
+            Explore the financial services that fit your goals, lifestyle and future.
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card" data-service-id="investing" tabindex="0" role="button" aria-label="View details for Investing & Wealth">
-            <div class="service-card-top">
-              <span class="service-card-num">01</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 17l6-6 4 4 8-8" />
-                <path d="M15 7h6v6" />
+        <div class="services-v2-grid">
+          <!-- 1. Investment Planning (Featured Dark Navy Card) -->
+          <article class="svc-card is-featured" data-service-id="investing" tabindex="0" role="button" aria-label="View details for Investment Planning">
+            <div class="svc-card-top">
+              <svg class="svc-icon" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="6" y="34" width="8" height="10" stroke="#CFE30B" stroke-width="2.2" />
+                <rect x="19" y="28" width="8" height="16" stroke="#CFE30B" stroke-width="2.2" />
+                <rect x="32" y="21" width="8" height="23" stroke="#CFE30B" stroke-width="2.2" />
+                <rect x="45" y="13" width="8" height="31" stroke="#CFE30B" stroke-width="2.2" />
+                <path d="M9 26C24 22 36 14 48 5" stroke="#CFE30B" stroke-width="2.8" stroke-linecap="round" />
+                <path d="M41 4.5L49 4.5L47.5 12" stroke="#CFE30B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
             </div>
-            <h3>Investing &amp; Wealth</h3>
-            <p class="service-excerpt">Structured ETF and portfolio strategies matched to your goals, timeline, and risk tolerance.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
+            <h3>Investment Planning</h3>
+            <p class="svc-desc">Explore investment options based on your goals and risk preferences.</p>
           </article>
 
-          <article class="service-card" data-service-id="retirement" tabindex="0" role="button" aria-label="View details for Retirement Planning">
-            <div class="service-card-top">
-              <span class="service-card-num">02</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 7v5l3 2" />
+          <!-- 2. Insurance & Protection -->
+          <article class="svc-card" data-service-id="insurance" tabindex="0" role="button" aria-label="View details for Insurance & Protection">
+            <div class="svc-card-top">
+              <svg class="svc-icon" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 5L40 10.5V22.5C40 31.8 33 38.8 24 43C15 38.8 8 31.8 8 22.5V10.5L24 5Z" stroke="#0A1120" stroke-width="2.2" stroke-linejoin="round" />
+                <path d="M16.5 23.5L22 29L32 18" stroke="#CFE30B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
-            </div>
-            <h3>Retirement Planning</h3>
-            <p class="service-excerpt">Close the pension gap early with a realistic mix of state, workplace, and private retirement savings.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
-          </article>
-
-          <article class="service-card" data-service-id="insurance" tabindex="0" role="button" aria-label="View details for Insurance & Risk Protection">
-            <div class="service-card-top">
-              <span class="service-card-num">03</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
-                <path d="M9.5 12.2l1.8 1.8 3.7-3.8" />
-              </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
             </div>
             <h3>Insurance &amp; Protection</h3>
-            <p class="service-excerpt">Protect your income, health, and liability with coverage that makes sense—without overpaying.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
+            <p class="svc-desc">Understand the protection available for you and your family.</p>
           </article>
 
-          <article class="service-card" data-service-id="realestate" tabindex="0" role="button" aria-label="View details for Real Estate & Financing">
-            <div class="service-card-top">
-              <span class="service-card-num">04</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 10.5L12 3l9 7.5" />
-                <path d="M5.5 9.5V20h13V9.5" />
-                <path d="M10 20v-5h4v5" />
+          <!-- 3. Retirement Planning -->
+          <article class="svc-card" data-service-id="retirement" tabindex="0" role="button" aria-label="View details for Retirement Planning">
+            <div class="svc-card-top">
+              <svg class="svc-icon" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Seedling -->
+                <path d="M26 24V13" stroke="#0A1120" stroke-width="2" stroke-linecap="round" />
+                <path d="M26 14C22 14 14 11 13 4C20 4 25 8 26 14Z" fill="#CFE30B" stroke="#0A1120" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M26 14C30 14 38 11 39 4C32 4 27 8 26 14Z" fill="#CFE30B" stroke="#0A1120" stroke-width="1.8" stroke-linejoin="round" />
+                <!-- Left coin stack -->
+                <ellipse cx="16" cy="34" rx="10" ry="3.8" fill="#FAF5EF" stroke="#0A1120" stroke-width="2" />
+                <path d="M6 34V39C6 41.1 10.5 42.8 16 42.8C21.5 42.8 26 41.1 26 39V34" fill="#FAF5EF" stroke="#0A1120" stroke-width="2" />
+                <!-- Right coin stack -->
+                <ellipse cx="34" cy="27" rx="10" ry="3.8" fill="#FAF5EF" stroke="#0A1120" stroke-width="2" />
+                <path d="M24 27V32.5C24 34.6 28.5 36.3 34 36.3C39.5 36.3 44 34.6 44 32.5V27" fill="#FAF5EF" stroke="#0A1120" stroke-width="2" />
+                <path d="M24 32.5V37.8C24 39.9 28.5 41.6 34 41.6C39.5 41.6 44 39.9 44 37.8V32.5" fill="#FAF5EF" stroke="#0A1120" stroke-width="2" />
               </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
             </div>
-            <h3>Real Estate &amp; Financing</h3>
-            <p class="service-excerpt">Clear budgeting and financing concepts for your first home or capital-building investment property.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
+            <h3>Retirement Planning</h3>
+            <p class="svc-desc">Prepare financially for the retirement you want.</p>
           </article>
 
-          <article class="service-card" data-service-id="tax" tabindex="0" role="button" aria-label="View details for Tax-Optimized Structuring">
-            <div class="service-card-top">
-              <span class="service-card-num">05</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="4" y="3" width="16" height="18" rx="2" />
-                <path d="M8 8h8" />
-                <path d="M8 12h8" />
-                <path d="M8 16h5" />
+          <!-- 4. Real Estate Investment -->
+          <article class="svc-card" data-service-id="realestate" tabindex="0" role="button" aria-label="View details for Real Estate Investment">
+            <div class="svc-card-top">
+              <svg class="svc-icon svc-icon-wide" viewBox="0 0 80 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 43H77" stroke="#0A1120" stroke-width="2" stroke-linecap="round" />
+                <path d="M12 43V23L34 14V43" stroke="#0A1120" stroke-width="2" stroke-linejoin="round" />
+                <path d="M34 14V7L61 20V43" stroke="#0A1120" stroke-width="2" stroke-linejoin="round" />
+                <path d="M61 27H69V43" stroke="#0A1120" stroke-width="2" stroke-linejoin="round" />
+                <!-- Window -->
+                <rect x="17" y="24" width="11" height="8" stroke="#0A1120" stroke-width="1.8" />
+                <path d="M22.5 24V32" stroke="#0A1120" stroke-width="1.6" />
+                <!-- Lime Door -->
+                <rect x="44" y="27" width="8" height="16" fill="#CFE30B" stroke="#0A1120" stroke-width="2" />
+                <!-- Bush -->
+                <path d="M5 43C5 38.5 8 36 12 36C13.5 34.5 16.5 34.5 18 36.5C20.5 36.5 22.5 39 22.5 43" fill="#FAF5EF" stroke="#0A1120" stroke-width="1.9" stroke-linejoin="round" />
               </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
             </div>
-            <h3>Tax-Smart Structuring</h3>
-            <p class="service-excerpt">Use legal allowances and smart investment wrappers so more of your long-term returns stay yours.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
+            <h3>Real Estate Investment</h3>
+            <p class="svc-desc">Understand property investment opportunities, costs and risks.</p>
           </article>
 
-          <article class="service-card" data-service-id="checkup" tabindex="0" role="button" aria-label="View details for Full Financial Check-Up">
-            <div class="service-card-top">
-              <span class="service-card-num">06</span>
-              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" />
-                <path d="M20 20l-3.8-3.8" />
-                <path d="M8.5 11.2l1.8 1.8 3.2-3.4" />
+          <!-- 5. Wealth Planning -->
+          <article class="svc-card" data-service-id="wealth" tabindex="0" role="button" aria-label="View details for Wealth Planning">
+            <div class="svc-card-top">
+              <svg class="svc-icon svc-icon-wide" viewBox="0 0 76 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Short stack -->
+                <path d="M5 31V40C5 42.2 10 44 16 44C22 44 27 42.2 27 40V31" stroke="#0A1120" stroke-width="2" />
+                <path d="M5 35.5C5 37.7 10 39.5 16 39.5C22 39.5 27 37.7 27 35.5" stroke="#0A1120" stroke-width="1.8" />
+                <ellipse cx="16" cy="31" rx="11" ry="4" fill="#CFE30B" stroke="#0A1120" stroke-width="2" />
+                <!-- Medium stack -->
+                <path d="M27 22V38C27 40.2 32 42 38 42C44 42 49 40.2 49 38V22" stroke="#0A1120" stroke-width="2" />
+                <path d="M27 27.5C27 29.7 32 31.5 38 31.5C44 31.5 49 29.7 49 27.5" stroke="#0A1120" stroke-width="1.8" />
+                <path d="M27 33C27 35.2 32 37 38 37C44 37 49 35.2 49 33" stroke="#0A1120" stroke-width="1.8" />
+                <ellipse cx="38" cy="22" rx="11" ry="4" fill="#CFE30B" stroke="#0A1120" stroke-width="2" />
+                <!-- Tall stack -->
+                <path d="M49 11V36C49 38.2 54 40 60 40C66 40 71 38.2 71 36V11" stroke="#0A1120" stroke-width="2" />
+                <path d="M49 16.5C49 18.7 54 20.5 60 20.5C66 20.5 71 18.7 71 16.5" stroke="#0A1120" stroke-width="1.8" />
+                <path d="M49 22C49 24.2 54 26 60 26C66 26 71 24.2 71 22" stroke="#0A1120" stroke-width="1.8" />
+                <path d="M49 27.5C49 29.7 54 31.5 60 31.5C66 31.5 71 29.7 71 27.5" stroke="#0A1120" stroke-width="1.8" />
+                <path d="M49 32.5C49 34.7 54 36.5 60 36.5C66 36.5 71 34.7 71 32.5" stroke="#0A1120" stroke-width="1.8" />
+                <ellipse cx="60" cy="11" rx="11" ry="4" fill="#CFE30B" stroke="#0A1120" stroke-width="2" />
               </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
             </div>
-            <h3>Financial Check-Up</h3>
-            <p class="service-excerpt">An unbiased audit of your existing contracts, savings, and policies—so you know what to keep or optimize.</p>
-            <span class="service-card-link">
-              <span>Explore service</span>
-              <span aria-hidden="true">↗</span>
-            </span>
+            <h3>Wealth Planning</h3>
+            <p class="svc-desc">Organise your savings, investments and long-term financial priorities.</p>
+          </article>
+
+          <!-- 6. Personal Financial Planning -->
+          <article class="svc-card" data-service-id="checkup" tabindex="0" role="button" aria-label="View details for Personal Financial Planning">
+            <div class="svc-card-top">
+              <svg class="svc-icon svc-icon-wide" viewBox="0 0 72 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M51 6H12a4 4 0 0 0-4 4v28a4 4 0 0 0 4 4h46a4 4 0 0 0 4-4V16L51 6Z" stroke="#0A1120" stroke-width="2.1" stroke-linejoin="round" />
+                <path d="M51 6v10h11" stroke="#0A1120" stroke-width="2.1" stroke-linejoin="round" />
+                <!-- Pie chart -->
+                <circle cx="26" cy="25" r="11" stroke="#0A1120" stroke-width="2" />
+                <path d="M26 25V14A11 11 0 0 1 36.2 29Z" fill="#CFE30B" stroke="#0A1120" stroke-width="1.9" stroke-linejoin="round" />
+                <!-- Lines -->
+                <path d="M43 21H54" stroke="#0A1120" stroke-width="2" stroke-linecap="round" />
+                <path d="M43 27H54" stroke="#0A1120" stroke-width="2" stroke-linecap="round" />
+                <path d="M43 33H52" stroke="#0A1120" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span class="svc-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
+            </div>
+            <h3>Personal Financial Planning</h3>
+            <p class="svc-desc">Understand your current financial situation and plan your next steps.</p>
           </article>
         </div>
       </div>
@@ -380,87 +513,185 @@
     </section>
 
     <!-- ================================================================
-         05. HOW IT WORKS (Ivory) — Animated lime timeline on scroll
+         03. HOW IT WORKS (Ivory) — 4-Step Timeline + Commission Card + Expertise
          ================================================================ -->
-    <section class="band band-ivory section-pad" id="process" aria-labelledby="process-heading">
+    <section class="band band-ivory section-pad hiw-section" id="process" aria-labelledby="process-heading">
       <div class="container">
-        <div class="eyebrow-row compact">
-          <div class="eyebrow-left">
-            <span class="lime-dot" aria-hidden="true"></span>
-            <span>05 — HOW IT WORKS</span>
+        <div class="hiw-header">
+          <div>
+            <div class="about-eyebrow">
+              <span class="lime-dash" aria-hidden="true"></span>
+              <span>03 / HOW IT WORKS</span>
+            </div>
+            <h2 id="process-heading" class="about-v2-heading hiw-heading">
+              From questions to
+              <span class="underline-word">
+                <em>a plan.</em>
+                <svg class="brush-underline hiw-underline" viewBox="0 0 210 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 15.5C54 4.5 130 3.5 206 11" stroke="#CFE30B" stroke-width="3.4" stroke-linecap="round" />
+                </svg>
+              </span>
+            </h2>
           </div>
-          <span class="eyebrow-right">01 — 04</span>
+
+          <a
+            href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20would%20like%20to%20book%20a%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-pill hiw-cta hiw-cta-desktop"
+          >
+            <span class="cta-label">Book a consultation</span>
+            <span class="cta-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7" />
+                <path d="M9 7H17V15" />
+              </svg>
+            </span>
+          </a>
         </div>
 
-        <h2 id="process-heading" class="section-heading">
-          A calm, structured <em>process.</em>
-        </h2>
+        <!-- 4-Step Timeline -->
+        <div class="hiw-steps" id="processTimeline">
+          <div class="hiw-connector" aria-hidden="true"></div>
 
-        <div class="timeline" id="processTimeline">
-          <div class="timeline-rail" aria-hidden="true">
-            <div class="timeline-progress" id="timelineProgress"></div>
-          </div>
-
-          <article class="timeline-step">
-            <div class="timeline-node" aria-hidden="true">01</div>
-            <div class="timeline-content">
-              <h3>Free Introductory Call</h3>
-              <p>A relaxed 20-minute call to get to know each other, clarify your questions, and see if we’re a good fit—with zero obligation.</p>
-              <div class="collapsible-copy" data-collapsed-mobile="true">
-                <p class="muted-detail">You don’t need to prepare spreadsheets beforehand. Just bring whatever is currently on your mind—from old contracts to big future goals.</p>
-              </div>
-              <button type="button" class="read-more-btn small" aria-expanded="false">
-                <span>Read more</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-              </button>
+          <article class="hiw-step">
+            <div class="hiw-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16.5 9.5a5.5 5.5 0 0 1-5.5 5.5H6.5L3.5 17.5V9.5A5.5 5.5 0 0 1 9 4h2a5.5 5.5 0 0 1 5.5 5.5z" />
+                <circle cx="8" cy="9.5" r="0.7" fill="currentColor" stroke="none" />
+                <circle cx="10.2" cy="9.5" r="0.7" fill="currentColor" stroke="none" />
+                <circle cx="12.4" cy="9.5" r="0.7" fill="currentColor" stroke="none" />
+                <path d="M15.8 11.2a4.6 4.6 0 0 1 4.7 4.6v4.7l-2.4-1.8h-2.6a4.5 4.5 0 0 1-4.1-2.6" />
+              </svg>
+            </div>
+            <div class="hiw-step-body">
+              <h3 class="hiw-step-title"><span class="hiw-step-num">01</span>Get in touch</h3>
+              <p>Send a message or ask a question.</p>
             </div>
           </article>
 
-          <article class="timeline-step">
-            <div class="timeline-node" aria-hidden="true">02</div>
-            <div class="timeline-content">
-              <h3>Financial Analysis</h3>
-              <p>Together we map your income, expenses, existing contracts, tax situation, and personal priorities in one clean overview.</p>
-              <div class="collapsible-copy" data-collapsed-mobile="true">
-                <p class="muted-detail">You’ll immediately see where you’re already well positioned and where hidden gaps or unnecessary costs exist.</p>
-              </div>
-              <button type="button" class="read-more-btn small" aria-expanded="false">
-                <span>Read more</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-              </button>
+          <article class="hiw-step">
+            <div class="hiw-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3.5" y="5" width="17" height="15.5" rx="2.5" />
+                <path d="M8 3v3.5" />
+                <path d="M16 3v3.5" />
+                <path d="M3.5 9.5h17" />
+                <circle cx="8.5" cy="13.2" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="12" cy="13.2" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="15.5" cy="13.2" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="8.5" cy="16.8" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="12" cy="16.8" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="15.5" cy="16.8" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="hiw-step-body">
+              <h3 class="hiw-step-title"><span class="hiw-step-num">02</span>Meet with me</h3>
+              <p>Choose a time for your first conversation.</p>
             </div>
           </article>
 
-          <article class="timeline-step">
-            <div class="timeline-node" aria-hidden="true">03</div>
-            <div class="timeline-content">
-              <h3>Tailored Strategy &amp; Plan</h3>
-              <p>I design an understandable, step-by-step concept comparing real options side by side so you can decide at your own pace.</p>
-              <div class="collapsible-copy" data-collapsed-mobile="true">
-                <p class="muted-detail">Every recommendation is explained in plain language—pros, cons, fees, and flexibility—before anything is signed.</p>
-              </div>
-              <button type="button" class="read-more-btn small" aria-expanded="false">
-                <span>Read more</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-              </button>
+          <article class="hiw-step">
+            <div class="hiw-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11.2" cy="12.8" r="7.8" />
+                <circle cx="11.2" cy="12.8" r="4.4" />
+                <circle cx="11.2" cy="12.8" r="1.4" fill="currentColor" stroke="none" />
+                <path d="M11.8 12.2L19.5 4.5" />
+                <path d="M16.5 4.5h3v3" />
+              </svg>
+            </div>
+            <div class="hiw-step-body">
+              <h3 class="hiw-step-title"><span class="hiw-step-num">03</span>Set priorities</h3>
+              <p>We review your income, goals and existing cover.</p>
             </div>
           </article>
 
-          <article class="timeline-step">
-            <div class="timeline-node" aria-hidden="true">04</div>
-            <div class="timeline-content">
-              <h3>Implementation &amp; Ongoing Care</h3>
-              <p>I handle the paperwork smoothly and remain your long-term contact for annual check-ins and every new chapter of life.</p>
-              <div class="collapsible-copy" data-collapsed-mobile="true">
-                <p class="muted-detail">New job, move, marriage, children, or shifting goals—your plan stays updated right alongside you.</p>
-              </div>
-              <button type="button" class="read-more-btn small" aria-expanded="false">
-                <span>Read more</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-              </button>
+          <article class="hiw-step">
+            <div class="hiw-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5L14 3.5z" />
+                <path d="M14 3.5v5h5" />
+                <path d="M8.5 11.5l1.2 1.2 2.3-2.3" />
+                <path d="M13.5 12h2.8" />
+                <path d="M8.5 15.8l1.2 1.2 2.3-2.3" />
+                <path d="M13.5 16.3h2.8" />
+              </svg>
+            </div>
+            <div class="hiw-step-body">
+              <h3 class="hiw-step-title"><span class="hiw-step-num">04</span>Compare options</h3>
+              <p>Explore investments and insurance that fit your goals.</p>
             </div>
           </article>
         </div>
+
+        <!-- Dark Navy Commission Callout Card -->
+        <div class="commission-card">
+          <div class="commission-left">
+            <span class="commission-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="#CFE30B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="19" cy="10" rx="7.5" ry="3.2" />
+                <path d="M11.5 10v5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-5" />
+                <path d="M11.5 15v5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-5" />
+                <ellipse cx="11.5" cy="18.5" rx="6.5" ry="2.7" fill="#0A1120" />
+                <path d="M5 18.5v4c0 1.5 2.9 2.7 6.5 2.7s6.5-1.2 6.5-2.7v-4" />
+              </svg>
+            </span>
+            <div>
+              <h3>How commissions work</h3>
+              <p>Product providers pay HORBACH commissions for arranging and servicing financial products.</p>
+            </div>
+          </div>
+
+          <div class="commission-divider" aria-hidden="true"></div>
+
+          <div class="commission-right">
+            <div class="commission-stat-row">
+              <span class="commission-num">250+</span>
+              <span class="commission-unit">product partners</span>
+            </div>
+            <p>HORBACH is part of Swiss Life Germany.</p>
+          </div>
+        </div>
+
+        <!-- Expertise & Creative Skills Rows -->
+        <div class="hiw-skills">
+          <div class="skill-row">
+            <span class="skill-label">Financial expertise</span>
+            <p class="skill-items">
+              <span>Financial planning</span>
+              <span class="lime-sep" aria-hidden="true"></span>
+              <span>Financial consulting</span>
+            </p>
+          </div>
+          <div class="skill-row">
+            <span class="skill-label">Creative skills</span>
+            <p class="skill-items">
+              <span>Content marketing</span>
+              <span class="lime-sep" aria-hidden="true"></span>
+              <span>Content strategy</span>
+              <span class="lime-sep" aria-hidden="true"></span>
+              <span>Commercial photography</span>
+              <span class="lime-sep" aria-hidden="true"></span>
+              <span>Social media marketing</span>
+            </p>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20would%20like%20to%20book%20a%20consultation."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-pill hiw-cta hiw-cta-mobile"
+        >
+          <span class="cta-label">Book a consultation</span>
+          <span class="cta-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7" />
+              <path d="M9 7H17V15" />
+            </svg>
+          </span>
+        </a>
       </div>
     </section>
 

@@ -7,9 +7,9 @@
   const SERVICE_DATA = {
     investing: {
       num: 'SERVICE 01',
-      title: 'Investing & Wealth',
-      topic: 'Investing & Wealth',
-      summary: 'Build long-term wealth with a clear, disciplined investment strategy tailored to your goals, timeline, and comfort with market movement.',
+      title: 'Investment Planning',
+      topic: 'Investment Planning',
+      summary: 'Explore investment options based on your goals, timeline, and risk preferences with clear, disciplined guidance.',
       points: [
         'Low-cost, globally diversified ETF and portfolio planning',
         'Objective comparison of investment accounts and fee structures',
@@ -18,10 +18,10 @@
       ],
     },
     retirement: {
-      num: 'SERVICE 02',
+      num: 'SERVICE 03',
       title: 'Retirement Planning',
       topic: 'Retirement Planning',
-      summary: 'Understand your real pension gap early and close it systematically using the right mix of German state, workplace, and private options.',
+      summary: 'Prepare financially for the retirement you want by understanding your real pension gap early and closing it systematically.',
       points: [
         'Individual calculation of your expected net retirement income',
         'Side-by-side comparison of Rürup, Riester, bAV, and private plans',
@@ -30,10 +30,10 @@
       ],
     },
     insurance: {
-      num: 'SERVICE 03',
+      num: 'SERVICE 02',
       title: 'Insurance & Protection',
       topic: 'Insurance & Protection',
-      summary: 'Protect your livelihood, health, and family against real financial risks—while cutting out overpriced or redundant contracts.',
+      summary: 'Understand the protection available for you and your family—covering real risks without overpriced or redundant contracts.',
       points: [
         'Disability (Berufsunfähigkeit) and income protection tailored to your profession',
         'Private vs. statutory health insurance analysis (PKV / GKV)',
@@ -43,9 +43,9 @@
     },
     realestate: {
       num: 'SERVICE 04',
-      title: 'Real Estate & Financing',
-      topic: 'Real Estate & Financing',
-      summary: 'Prepare thoughtfully for your first home or an investment property with realistic budgeting and structured mortgage planning.',
+      title: 'Real Estate Investment',
+      topic: 'Real Estate Investment',
+      summary: 'Understand property investment opportunities, costs, and risks with realistic budgeting and structured financing.',
       points: [
         'Affordability and equity planning before you sign anything',
         'Financing structure comparisons across fixed-rate terms',
@@ -53,23 +53,23 @@
         'Integration with your broader wealth and retirement plan',
       ],
     },
-    tax: {
+    wealth: {
       num: 'SERVICE 05',
-      title: 'Tax-Smart Structuring',
-      topic: 'Tax-Smart Structuring',
-      summary: 'Make smart structural choices so legal allowances and tax-efficient vehicles help accelerate your long-term financial progress.',
+      title: 'Wealth Planning',
+      topic: 'Wealth Planning',
+      summary: 'Organise your savings, investments, and long-term financial priorities into one clear, coherent roadmap.',
       points: [
-        'Overview of relevant tax-advantaged savings and pension options',
-        'Smart coordination of allowances and investment wrappers',
-        'Clear documentation prepared for collaboration with your tax advisor',
-        'Long-term net-return focus instead of short-term gimmicks',
+        'Clear overview of assets, liquidity, and long-term net worth',
+        'Smart coordination of tax allowances and investment wrappers',
+        'Goal-based allocation across short, medium, and long horizons',
+        'Regular check-ins so your wealth plan adapts as life evolves',
       ],
     },
     checkup: {
       num: 'SERVICE 06',
-      title: 'Financial Check-Up',
-      topic: 'Full financial review',
-      summary: 'Bring every existing contract, policy, and savings account into one transparent overview so you know what to keep, optimize, or cancel.',
+      title: 'Personal Financial Planning',
+      topic: 'Personal Financial Planning',
+      summary: 'Understand your current financial situation and plan your next steps with an unbiased review of your contracts and goals.',
       points: [
         'Full audit of existing policies, fees, and coverage gaps',
         'Clear priority list: what needs attention now vs. later',
@@ -178,7 +178,23 @@
     }, 260);
   }
 
-  openBookingButtons.forEach((btn) => btn.addEventListener('click', () => openBooking()));
+  // =========================================================================
+  // Direct WhatsApp redirect for every "Book a consultation" CTA
+  // =========================================================================
+  const WHATSAPP_BASE = 'https://wa.me/4915128912106';
+  function redirectToWhatsApp(topic) {
+    const text = topic
+      ? `Hello Elias, I would like to book a consultation about ${topic}.`
+      : 'Hello Elias, I would like to book a consultation.';
+    window.open(`${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+  }
+
+  openBookingButtons.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      if (navDrawer.classList.contains('open')) closeDrawer();
+      redirectToWhatsApp();
+    })
+  );
   bookingClose.addEventListener('click', closeBooking);
   bookingBackdrop.addEventListener('click', closeBooking);
   successDone.addEventListener('click', closeBooking);
@@ -211,7 +227,7 @@
   // =========================================================================
   // Service Detail Modal (Section 03)
   // =========================================================================
-  const serviceCards = document.querySelectorAll('.service-card');
+  const serviceCards = document.querySelectorAll('.svc-card, .service-card');
   const serviceBackdrop = document.getElementById('serviceBackdrop');
   const serviceClose = document.getElementById('serviceClose');
   const serviceModalNum = document.getElementById('serviceModalNum');
@@ -263,7 +279,10 @@
 
   serviceClose.addEventListener('click', closeServiceModal);
   serviceBackdrop.addEventListener('click', closeServiceModal);
-  serviceBookBtn.addEventListener('click', () => openBooking(activeServiceTopic));
+  serviceBookBtn.addEventListener('click', () => {
+    closeServiceModal();
+    redirectToWhatsApp(activeServiceTopic);
+  });
 
   // Escape key closes topmost overlay
   document.addEventListener('keydown', (event) => {
