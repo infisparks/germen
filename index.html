@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elias Reiter — Financial Advisor | Hannover, DE</title>
+  <meta name="description" content="Independent financial advisor at HORBACH in Hannover, DE. Helping teachers, doctors, young professionals, and families make sense of investing, insurance, and retirement planning." />
+
+  <!-- Editorial serif & clean geometric sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-wrap">
+      <div class="header-inner">
+        <a href="#top" class="brand" aria-label="Elias Reiter Home">
+          <span class="monogram" aria-hidden="true">
+            <span class="monogram-e">E</span><span class="monogram-r">R</span>
+          </span>
+          <span class="brand-square" aria-hidden="true"></span>
+          <span class="brand-name">Elias Reiter</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#top" class="desktop-nav-link is-active">Home</a>
+          <a href="#about" class="desktop-nav-link">About me</a>
+          <a href="#services" class="desktop-nav-link">Services</a>
+          <a href="#contact" class="desktop-nav-link">Contact</a>
+          <button
+            type="button"
+            class="menu-btn header-arrow-btn open-booking"
+            aria-label="Book a consultation"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7" />
+              <path d="M9 7H17V15" />
+            </svg>
+          </button>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-btn mobile-menu-btn"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navDrawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+      <div class="header-rule" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================================================================
+         01. HERO (Ivory)
+         ================================================================ -->
+    <section class="band band-ivory hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-row">
+            <div class="eyebrow-left">
+              <span class="lime-dot" aria-hidden="true"></span>
+              <span>FINANCIAL ADVISOR</span>
+            </div>
+            <span class="eyebrow-divider" aria-hidden="true"></span>
+            <span class="eyebrow-right">HANNOVER, DE</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-headline">
+            <span class="headline-line-1">Your finances.</span>
+            <span class="headline-line-2">
+              <em>Made</em>
+              <span class="underline-word">
+                <em>clear.</em>
+                <svg class="brush-underline" viewBox="0 0 230 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 17.5C58 5.5 144 3.5 226 11.5" stroke="#CFE30B" stroke-width="3.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </span>
+          </h1>
+
+          <div class="hero-desktop-bottom">
+            <p class="hero-copy">
+              I’m Elias Reiter. I help you make sense of investing, insurance and retirement planning.
+            </p>
+
+            <button type="button" class="cta-pill open-booking">
+              <span class="cta-label">Book a consultation</span>
+              <span class="cta-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7H17V15" />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="portrait-stage">
+          <div class="portrait-frame">
+            <img
+              src="assets/elias-portrait.webp"
+              alt="Portrait of Elias Reiter, financial advisor in Hannover, Germany"
+              class="portrait-img"
+              width="960"
+              height="1056"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div class="hero-mobile-bottom">
+          <p class="hero-copy">
+            I’m Elias Reiter. I help you make sense of investing, insurance and retirement planning.
+          </p>
+
+          <button type="button" class="cta-pill open-booking">
+            <span class="cta-label">Book a consultation</span>
+            <span class="cta-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7" />
+                <path d="M9 7H17V15" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02. ABOUT ELIAS (White)
+         ================================================================ -->
+    <section class="band band-white section-pad" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>02 — ABOUT ELIAS</span>
+          </div>
+          <span class="eyebrow-right">HORBACH HANNOVER</span>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-heading-col">
+            <h2 id="about-heading" class="section-heading">
+              Honest advice, built for <em>real life.</em>
+            </h2>
+            <div class="about-highlight-card">
+              <span class="highlight-kicker">Based in Hannover</span>
+              <p>Rathenaustraße 13/14 · Online consultations across Germany in DE &amp; EN.</p>
+            </div>
+          </div>
+
+          <div class="about-text-col">
+            <p class="lead-p">
+              Most people don’t avoid financial planning because they don’t care—they avoid it because the industry makes simple decisions feel overwhelming.
+            </p>
+
+            <div class="collapsible-copy" data-collapsed-mobile="true">
+              <p>
+                As a financial advisor with HORBACH in Hannover, I help you cut through product jargon, compare options objectively, and build a cohesive plan for your income, protection, investing, and retirement.
+              </p>
+              <p>
+                Whether you’re signing your first employment contract, starting a family, entering civil service, or planning long-term wealth, you’ll always leave our conversations knowing <em>what</em> you have, <em>why</em> it matters, and <em>what to do next</em>.
+              </p>
+            </div>
+
+            <button type="button" class="read-more-btn" aria-expanded="false">
+              <span>Read more</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+
+            <div class="stats-row">
+              <div class="stat">
+                <strong>20 min</strong>
+                <span>Free intro call</span>
+              </div>
+              <div class="stat">
+                <strong>100%</strong>
+                <span>Plain language</span>
+              </div>
+              <div class="stat">
+                <strong>DE / EN</strong>
+                <span>Bilingual advice</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03. FINANCIAL SERVICES (Ivory) — Numbered 01–06 interactive cards
+         ================================================================ -->
+    <section class="band band-ivory section-pad" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>03 — FINANCIAL SERVICES</span>
+          </div>
+          <span class="eyebrow-right">01 — 06</span>
+        </div>
+
+        <div class="section-header-split">
+          <h2 id="services-heading" class="section-heading">
+            Everything in your financial life, <em>aligned.</em>
+          </h2>
+          <p class="section-sub">
+            Select any area below to explore what we cover—and how it fits into your overall strategy.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-service-id="investing" tabindex="0" role="button" aria-label="View details for Investing & Wealth">
+            <div class="service-card-top">
+              <span class="service-card-num">01</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 17l6-6 4 4 8-8" />
+                <path d="M15 7h6v6" />
+              </svg>
+            </div>
+            <h3>Investing &amp; Wealth</h3>
+            <p class="service-excerpt">Structured ETF and portfolio strategies matched to your goals, timeline, and risk tolerance.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+
+          <article class="service-card" data-service-id="retirement" tabindex="0" role="button" aria-label="View details for Retirement Planning">
+            <div class="service-card-top">
+              <span class="service-card-num">02</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3>Retirement Planning</h3>
+            <p class="service-excerpt">Close the pension gap early with a realistic mix of state, workplace, and private retirement savings.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+
+          <article class="service-card" data-service-id="insurance" tabindex="0" role="button" aria-label="View details for Insurance & Risk Protection">
+            <div class="service-card-top">
+              <span class="service-card-num">03</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+                <path d="M9.5 12.2l1.8 1.8 3.7-3.8" />
+              </svg>
+            </div>
+            <h3>Insurance &amp; Protection</h3>
+            <p class="service-excerpt">Protect your income, health, and liability with coverage that makes sense—without overpaying.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+
+          <article class="service-card" data-service-id="realestate" tabindex="0" role="button" aria-label="View details for Real Estate & Financing">
+            <div class="service-card-top">
+              <span class="service-card-num">04</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5.5 9.5V20h13V9.5" />
+                <path d="M10 20v-5h4v5" />
+              </svg>
+            </div>
+            <h3>Real Estate &amp; Financing</h3>
+            <p class="service-excerpt">Clear budgeting and financing concepts for your first home or capital-building investment property.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+
+          <article class="service-card" data-service-id="tax" tabindex="0" role="button" aria-label="View details for Tax-Optimized Structuring">
+            <div class="service-card-top">
+              <span class="service-card-num">05</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="3" width="16" height="18" rx="2" />
+                <path d="M8 8h8" />
+                <path d="M8 12h8" />
+                <path d="M8 16h5" />
+              </svg>
+            </div>
+            <h3>Tax-Smart Structuring</h3>
+            <p class="service-excerpt">Use legal allowances and smart investment wrappers so more of your long-term returns stay yours.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+
+          <article class="service-card" data-service-id="checkup" tabindex="0" role="button" aria-label="View details for Full Financial Check-Up">
+            <div class="service-card-top">
+              <span class="service-card-num">06</span>
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.8-3.8" />
+                <path d="M8.5 11.2l1.8 1.8 3.2-3.4" />
+              </svg>
+            </div>
+            <h3>Financial Check-Up</h3>
+            <p class="service-excerpt">An unbiased audit of your existing contracts, savings, and policies—so you know what to keep or optimize.</p>
+            <span class="service-card-link">
+              <span>Explore service</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04. WHO I HELP (Navy) — Swipeable carousel on mobile + progress dots
+         ================================================================ -->
+    <section class="band band-navy section-pad" id="who" aria-labelledby="who-heading">
+      <div class="container">
+        <div class="eyebrow-row compact light">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>04 — WHO I HELP</span>
+          </div>
+          <span class="eyebrow-right">TAILORED CONCEPTS</span>
+        </div>
+
+        <h2 id="who-heading" class="section-heading light">
+          Specialized guidance for <em>your path.</em>
+        </h2>
+
+        <div class="audience-track" id="audienceTrack">
+          <article class="audience-card">
+            <span class="audience-index">01</span>
+            <h3>Teachers</h3>
+            <p>Clear guidance on civil servant benefits (<em>Verbeamtung</em>), private vs. statutory health insurance, and long-term pension security.</p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-index">02</span>
+            <h3>Doctors &amp; Medical Professionals</h3>
+            <p>Income protection tailored to clinical careers, liability review, and wealth planning built around demanding schedules.</p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-index">03</span>
+            <h3>Young Professionals</h3>
+            <p>Turn your first full-time salary into momentum—emergency reserves, smart ETF savings, and essential coverage without clutter.</p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-index">04</span>
+            <h3>Families</h3>
+            <p>Protect what matters most, balance monthly budgets, and build dedicated savings plans for your children’s future and home goals.</p>
+          </article>
+        </div>
+
+        <div class="carousel-dots" id="audienceDots" aria-label="Slide indicators">
+          <button type="button" class="dot is-active" aria-label="Slide 1"></button>
+          <button type="button" class="dot" aria-label="Slide 2"></button>
+          <button type="button" class="dot" aria-label="Slide 3"></button>
+          <button type="button" class="dot" aria-label="Slide 4"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05. HOW IT WORKS (Ivory) — Animated lime timeline on scroll
+         ================================================================ -->
+    <section class="band band-ivory section-pad" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>05 — HOW IT WORKS</span>
+          </div>
+          <span class="eyebrow-right">01 — 04</span>
+        </div>
+
+        <h2 id="process-heading" class="section-heading">
+          A calm, structured <em>process.</em>
+        </h2>
+
+        <div class="timeline" id="processTimeline">
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-step">
+            <div class="timeline-node" aria-hidden="true">01</div>
+            <div class="timeline-content">
+              <h3>Free Introductory Call</h3>
+              <p>A relaxed 20-minute call to get to know each other, clarify your questions, and see if we’re a good fit—with zero obligation.</p>
+              <div class="collapsible-copy" data-collapsed-mobile="true">
+                <p class="muted-detail">You don’t need to prepare spreadsheets beforehand. Just bring whatever is currently on your mind—from old contracts to big future goals.</p>
+              </div>
+              <button type="button" class="read-more-btn small" aria-expanded="false">
+                <span>Read more</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="timeline-step">
+            <div class="timeline-node" aria-hidden="true">02</div>
+            <div class="timeline-content">
+              <h3>Financial Analysis</h3>
+              <p>Together we map your income, expenses, existing contracts, tax situation, and personal priorities in one clean overview.</p>
+              <div class="collapsible-copy" data-collapsed-mobile="true">
+                <p class="muted-detail">You’ll immediately see where you’re already well positioned and where hidden gaps or unnecessary costs exist.</p>
+              </div>
+              <button type="button" class="read-more-btn small" aria-expanded="false">
+                <span>Read more</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="timeline-step">
+            <div class="timeline-node" aria-hidden="true">03</div>
+            <div class="timeline-content">
+              <h3>Tailored Strategy &amp; Plan</h3>
+              <p>I design an understandable, step-by-step concept comparing real options side by side so you can decide at your own pace.</p>
+              <div class="collapsible-copy" data-collapsed-mobile="true">
+                <p class="muted-detail">Every recommendation is explained in plain language—pros, cons, fees, and flexibility—before anything is signed.</p>
+              </div>
+              <button type="button" class="read-more-btn small" aria-expanded="false">
+                <span>Read more</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="timeline-step">
+            <div class="timeline-node" aria-hidden="true">04</div>
+            <div class="timeline-content">
+              <h3>Implementation &amp; Ongoing Care</h3>
+              <p>I handle the paperwork smoothly and remain your long-term contact for annual check-ins and every new chapter of life.</p>
+              <div class="collapsible-copy" data-collapsed-mobile="true">
+                <p class="muted-detail">New job, move, marriage, children, or shifting goals—your plan stays updated right alongside you.</p>
+              </div>
+              <button type="button" class="read-more-btn small" aria-expanded="false">
+                <span>Read more</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06. WHY CHOOSE ME (White)
+         ================================================================ -->
+    <section class="band band-white section-pad" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>06 — WHY CHOOSE ME</span>
+          </div>
+          <span class="eyebrow-right">CORE VALUES</span>
+        </div>
+
+        <h2 id="why-heading" class="section-heading">
+          Advice you can actually <em>trust.</em>
+        </h2>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-dot" aria-hidden="true"></span>
+            <h3>Transparent &amp; Objective</h3>
+            <p>Clear explanations of how products work, what they cost, and why they fit—with access to a broad range of vetted German providers.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-dot" aria-hidden="true"></span>
+            <h3>Zero Sales Pressure</h3>
+            <p>Take the time you need to review documents, ask questions, and decide with complete confidence.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-dot" aria-hidden="true"></span>
+            <h3>Holistic Perspective</h3>
+            <p>Your insurance, investments, taxes, and retirement don’t live in silos—we connect the dots so every euro works together.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-dot" aria-hidden="true"></span>
+            <h3>Local &amp; Digital</h3>
+            <p>Meet in person at Rathenaustraße 13/14 in Hannover or jump on a convenient video call from anywhere in Germany.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         07. CLIENT TESTIMONIALS (Ivory) — Hidden until real reviews exist
+         ================================================================ -->
+    <section class="band band-ivory section-pad" id="testimonials" aria-labelledby="testimonials-heading" hidden>
+      <div class="container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>07 — CLIENT TESTIMONIALS</span>
+          </div>
+          <span class="eyebrow-right">VERIFIED REVIEWS</span>
+        </div>
+
+        <h2 id="testimonials-heading" class="section-heading">
+          What clients <em>say.</em>
+        </h2>
+
+        <div class="testimonials-grid">
+          <!-- Populate with verified client reviews and remove `hidden` from #testimonials -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         08. FAQ (White) — Full-width clean accordion
+         ================================================================ -->
+    <section class="band band-white section-pad" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="eyebrow-row compact">
+          <div class="eyebrow-left">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span>08 — FAQ</span>
+          </div>
+          <span class="eyebrow-right">COMMON QUESTIONS</span>
+        </div>
+
+        <h2 id="faq-heading" class="section-heading">
+          Questions, <em>answered.</em>
+        </h2>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Is the first introductory call really free?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes—100% free and non-binding. It’s a 20-minute conversation to understand your goals, answer initial questions, and see whether working together makes sense.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do I need to live in Hannover to work with you?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Not at all. While you’re always welcome at our office on Rathenaustraße 13/14 in Hannover, most appointments can be done smoothly via video call across Germany.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can you review my existing insurance and savings contracts?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. I’ll analyze what you already have, highlight what’s worth keeping, and point out any gaps, overlaps, or unnecessarily high fees—honestly and transparently.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you advise in both English and German?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes, consultations are available in both German and English, making complex German financial topics easy to understand for locals and expats alike.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What should I prepare for our first meeting?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Nothing formal is required for the intro call. Just bring your questions and a rough idea of what you’d like to sort out or plan for over the coming years.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         09. BOOK A CONSULTATION (Lime)
+         ================================================================ -->
+    <section class="band band-lime section-pad cta-band" id="book" aria-labelledby="book-heading">
+      <div class="container cta-band-inner">
+        <div class="eyebrow-row compact dark">
+          <div class="eyebrow-left">
+            <span class="dark-dot" aria-hidden="true"></span>
+            <span>09 — BOOK A CONSULTATION</span>
+          </div>
+          <span class="eyebrow-right">FREE INTRO CALL</span>
+        </div>
+
+        <h2 id="book-heading" class="cta-band-heading">
+          Ready to make your finances <em>clear?</em>
+        </h2>
+        <p class="cta-band-sub">
+          Schedule your free 20-minute introductory call online, meet in Hannover, or message me directly on WhatsApp.
+        </p>
+
+        <div class="cta-band-actions">
+          <button type="button" class="cta-pill dark-pill open-booking">
+            <span class="cta-label">Book a consultation</span>
+            <span class="cta-circle lime-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7" />
+                <path d="M9 7H17V15" />
+              </svg>
+            </span>
+          </button>
+
+          <a
+            href="https://wa.me/4915128912106?text=Hi%20Elias%2C%20I%27d%20like%20to%20book%20a%20free%20introductory%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whatsapp-pill"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>WhatsApp · +49 1512 8912106</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================================
+       10. CONTACT & FOOTER (Navy)
+       ================================================================== -->
+  <footer class="band band-navy site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand brand-light" aria-label="Elias Reiter Home">
+            <span class="monogram light" aria-hidden="true">
+              <span class="monogram-e">E</span><span class="monogram-r">R</span>
+            </span>
+            <span class="brand-square" aria-hidden="true"></span>
+            <span class="brand-name light">Elias Reiter</span>
+          </a>
+          <p class="footer-tagline">
+            Financial Advisor · HORBACH Hannover<br />
+            Making investing, insurance, and retirement planning clear.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:elias.reiter@horbach.de">elias.reiter@horbach.de</a></li>
+            <li><a href="tel:+4915128912106">+49 1512 8912106</a></li>
+            <li><span>Rathenaustraße 13/14<br />30159 Hannover, Germany</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Elias</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#who">Who I Help</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/4915128912106" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Elias Reiter · Financial Advisory at HORBACH Hannover</span>
+        <span>Hannover, DE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Navigation Drawer (Mobile) -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="brand">
+        <span class="monogram" aria-hidden="true">
+          <span class="monogram-e">E</span><span class="monogram-r">R</span>
+        </span>
+        <span class="brand-square" aria-hidden="true"></span>
+        <span class="brand-name">Elias Reiter</span>
+      </div>
+      <button type="button" class="menu-btn close-btn" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6L18 18" />
+          <path d="M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <div class="header-rule"></div>
+    <nav class="drawer-nav">
+      <a href="#top" class="drawer-link">Home</a>
+      <a href="#about" class="drawer-link">About me</a>
+      <a href="#services" class="drawer-link">Services</a>
+      <a href="#who" class="drawer-link">Who I help</a>
+      <a href="#process" class="drawer-link">How it works</a>
+      <a href="#faq" class="drawer-link">FAQ</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </nav>
+    <div class="drawer-footer">
+      <p class="drawer-location"><span class="lime-dot"></span> Rathenaustraße 13/14, Hannover</p>
+      <button type="button" class="cta-pill open-booking">
+        <span class="cta-label">Book a consultation</span>
+        <span class="cta-circle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7" />
+            <path d="M9 7H17V15" />
+          </svg>
+        </span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Service Detail Modal -->
+  <div class="modal-backdrop" id="serviceBackdrop" hidden></div>
+  <div class="detail-modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <div class="eyebrow-left modal-eyebrow">
+          <span class="lime-dot" aria-hidden="true"></span>
+          <span id="serviceModalNum">SERVICE 01</span>
+        </div>
+        <h2 id="serviceModalTitle" class="modal-title">Service Title</h2>
+      </div>
+      <button type="button" class="menu-btn close-btn" id="serviceClose" aria-label="Close service details">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6L18 18" />
+          <path d="M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <p id="serviceModalSummary" class="service-modal-summary"></p>
+    <ul id="serviceModalPoints" class="service-modal-points"></ul>
+    <button type="button" class="cta-pill" id="serviceBookBtn">
+      <span class="cta-label">Book a consultation</span>
+      <span class="cta-circle" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 17L17 7" />
+          <path d="M9 7H17V15" />
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- Consultation Booking Modal -->
+  <div class="modal-backdrop" id="bookingBackdrop" hidden></div>
+  <div class="booking-modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <div class="eyebrow-left modal-eyebrow">
+          <span class="lime-dot" aria-hidden="true"></span>
+          <span>INTRODUCTORY CALL</span>
+        </div>
+        <h2 id="bookingTitle" class="modal-title">Book a <em>consultation</em></h2>
+      </div>
+      <button type="button" class="menu-btn close-btn" id="bookingClose" aria-label="Close booking dialog">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6L18 18" />
+          <path d="M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <form id="bookingForm" class="booking-form" novalidate>
+      <div class="field-group">
+        <label for="fullName">Full name *</label>
+        <input id="fullName" name="fullName" type="text" placeholder="Enter your name" required />
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email address *</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label for="topic">Main topic</label>
+          <select id="topic" name="topic">
+            <option value="Full financial review">Full financial review</option>
+            <option value="Investing & Wealth">Investing &amp; Wealth</option>
+            <option value="Retirement Planning">Retirement Planning</option>
+            <option value="Insurance & Protection">Insurance &amp; Protection</option>
+            <option value="Real Estate & Financing">Real Estate &amp; Financing</option>
+            <option value="Tax-Smart Structuring">Tax-Smart Structuring</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="format">Format</label>
+          <select id="format" name="format">
+            <option value="Video call (20 min)">Video call (20 min)</option>
+            <option value="In person — Hannover">In person — Hannover</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="notes">Anything you'd like to focus on?</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Optional note about your goals or questions"></textarea>
+      </div>
+
+      <p class="form-error" id="formError" role="alert" hidden></p>
+
+      <button type="submit" class="cta-pill submit-pill">
+        <span class="cta-label">Request consultation</span>
+        <span class="cta-circle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7" />
+            <path d="M9 7H17V15" />
+          </svg>
+        </span>
+      </button>
+    </form>
+
+    <div class="booking-success" id="bookingSuccess" hidden>
+      <div class="success-badge" aria-hidden="true">✓</div>
+      <h3>Thank you — request received.</h3>
+      <p>I’ll follow up via email within one business day with available times for your introductory call.</p>
+      <button type="button" class="secondary-btn" id="successDone">Back to page</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
