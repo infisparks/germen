@@ -1,6 +1,17 @@
 (() => {
   const body = document.body;
 
+  // Canonical external & contact links
+  const socialLinks = {
+    instagram: 'https://www.instagram.com/reiterhilftdirweiter/',
+    linkedin: 'https://de.linkedin.com/in/elias-reiter-509b49340',
+    whatsapp: 'https://wa.me/4915128912106',
+    email: 'mailto:elias.reiter@horbach.de',
+    phone: 'tel:+4915128912106',
+    location: 'https://www.google.com/maps/search/?api=1&query=Rathenaustra%C3%9Fe+13%2F14+30159+Hannover+Germany',
+    company: 'https://www.horbach.de/',
+  };
+
   // =========================================================================
   // Service Detail Data
   // =========================================================================
@@ -181,7 +192,7 @@
   // =========================================================================
   // Direct WhatsApp redirect for every "Book a consultation" CTA
   // =========================================================================
-  const WHATSAPP_BASE = 'https://wa.me/4915128912106';
+  const WHATSAPP_BASE = socialLinks.whatsapp;
   function redirectToWhatsApp(topic) {
     const text = topic
       ? `Hello Elias, I would like to book a consultation about ${topic}.`

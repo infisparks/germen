@@ -5,6 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Elias Reiter — Financial Advisor | Hannover, DE</title>
   <meta name="description" content="Independent financial advisor at HORBACH in Hannover, DE. Helping teachers, doctors, young professionals, and families make sense of investing, insurance, and retirement planning." />
+  <link rel="canonical" href="https://eliasreiter.vercel.app/" />
+
+  <!-- Open Graph / Social Link Preview (WhatsApp, Instagram, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Elias Reiter" />
+  <meta property="og:url" content="https://eliasreiter.vercel.app/" />
+  <meta property="og:title" content="Elias Reiter — Financial Advisor | Hannover, DE" />
+  <meta property="og:description" content="Personal financial planning in Hannover, Germany. Clear guidance on investing, insurance, and retirement planning." />
+  <meta property="og:image" content="https://eliasreiter.vercel.app/assets/thumbnail.png" />
+  <meta property="og:image:secure_url" content="https://eliasreiter.vercel.app/assets/thumbnail.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Elias Reiter — Financial Advisor in Hannover, Germany" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://eliasreiter.vercel.app/" />
+  <meta name="twitter:title" content="Elias Reiter — Financial Advisor | Hannover, DE" />
+  <meta name="twitter:description" content="Personal financial planning in Hannover, Germany. Clear guidance on investing, insurance, and retirement planning." />
+  <meta name="twitter:image" content="https://eliasreiter.vercel.app/assets/thumbnail.png" />
 
   <!-- Editorial serif & clean geometric sans-serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,6 +51,7 @@
           <a href="#top" class="desktop-nav-link is-active">Home</a>
           <a href="#about" class="desktop-nav-link">About me</a>
           <a href="#services" class="desktop-nav-link">Services</a>
+          <a href="#insights" class="desktop-nav-link">Insights</a>
           <a href="#contact" class="desktop-nav-link">Contact</a>
           <button
             type="button"
@@ -93,19 +115,41 @@
               I’m Elias Reiter. I help you make sense of investing, insurance and retirement planning.
             </p>
 
-            <button type="button" class="cta-pill open-booking">
-              <span class="cta-label">Book a consultation</span>
-              <span class="cta-circle" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 17L17 7" />
-                  <path d="M9 7H17V15" />
-                </svg>
-              </span>
-            </button>
+            <div class="hero-desktop-actions">
+              <button type="button" class="cta-pill open-booking">
+                <span class="cta-label">Book a consultation</span>
+                <span class="cta-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7" />
+                    <path d="M9 7H17V15" />
+                  </svg>
+                </span>
+              </button>
+
+              <a href="#insights" class="watch-intro-btn">
+                <span class="watch-intro-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M9 7.5v9l7.5-4.5L9 7.5z" />
+                  </svg>
+                </span>
+                <span>Watch intro</span>
+              </a>
+            </div>
           </div>
         </div>
 
+        <img
+          src="assets/hannover-hall.webp"
+          alt=""
+          class="hero-desktop-sketch"
+          aria-hidden="true"
+          width="768"
+          height="576"
+          decoding="async"
+        />
+
         <div class="portrait-stage">
+          <span class="hero-portrait-halo" aria-hidden="true"></span>
           <div class="portrait-frame">
             <img
               src="assets/elias-portrait.webp"
@@ -133,6 +177,56 @@
               </svg>
             </span>
           </button>
+        </div>
+      </div>
+
+      <!-- Desktop-only Dark Navy 3-Column Feature Strip -->
+      <div class="container hero-strip-wrap">
+        <div class="hero-feature-strip" aria-label="Core financial services">
+          <a href="#services" class="hero-strip-item">
+            <span class="hero-strip-left">
+              <svg viewBox="0 0 40 34" fill="none" stroke="#CFE30B" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="23" width="6" height="8" />
+                <rect x="12" y="18" width="6" height="13" />
+                <rect x="21" y="13" width="6" height="18" />
+                <rect x="30" y="7" width="6" height="24" />
+                <path d="M5 17C14 14 22 9 30 3" stroke-linecap="round" />
+                <path d="M25 2.5H30.5V8" stroke-linecap="round" />
+              </svg>
+              <span>Investing</span>
+            </span>
+            <span class="hero-strip-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <span class="hero-strip-divider" aria-hidden="true"></span>
+
+          <a href="#services" class="hero-strip-item">
+            <span class="hero-strip-left">
+              <svg viewBox="0 0 36 36" fill="none" stroke="#CFE30B" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 3L31 7.8V17.5C31 24.8 25.4 30.2 18 33.5C10.6 30.2 5 24.8 5 17.5V7.8L18 3Z" />
+                <path d="M12.5 18.2L16.2 22L23.8 14" stroke-linecap="round" stroke-width="2.6" />
+              </svg>
+              <span>Insurance</span>
+            </span>
+            <span class="hero-strip-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <span class="hero-strip-divider" aria-hidden="true"></span>
+
+          <a href="#services" class="hero-strip-item">
+            <span class="hero-strip-left">
+              <svg viewBox="0 0 40 36" fill="none" stroke="#CFE30B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 19V11" />
+                <path d="M18 12C14.5 12 9 9.5 8.5 4.5C14 4.5 17.2 7.5 18 12Z" />
+                <path d="M18 12C21.5 12 27 9.5 27.5 4.5C22 4.5 18.8 7.5 18 12Z" />
+                <ellipse cx="18" cy="21" rx="9" ry="3.2" />
+                <path d="M9 21V26C9 27.8 13 29.2 18 29.2C23 29.2 27 27.8 27 26V21" />
+                <path d="M9 26V31C9 32.8 13 34.2 18 34.2C23 34.2 27 32.8 27 31V26" />
+              </svg>
+              <span>Retirement planning</span>
+            </span>
+            <span class="hero-strip-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
@@ -808,6 +902,148 @@
     </section>
 
     <!-- ================================================================
+         06. INSIGHTS (Ivory) — 4 Instagram Reel Cards
+         ================================================================ -->
+    <section class="band band-ivory section-pad insights-section" id="insights" aria-labelledby="insights-heading">
+      <div class="container">
+        <div class="insights-header">
+          <div class="insights-title-col">
+            <div class="about-eyebrow">
+              <span class="lime-dash" aria-hidden="true"></span>
+              <span>06 / INSIGHTS</span>
+            </div>
+            <h2 id="insights-heading" class="insights-heading">
+              Finance.
+              <span class="insights-heading-line-2">
+                <em>Simply</em>
+                <span class="underline-word">
+                  <em>explained.</em>
+                  <svg class="brush-underline insights-underline" viewBox="0 0 210 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M4 15.5C54 4.5 130 3.5 206 11" stroke="#CFE30B" stroke-width="3.6" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </span>
+            </h2>
+          </div>
+
+          <div class="insights-divider" aria-hidden="true"></div>
+
+          <p class="insights-sub">
+            Short explanations to help you understand everyday financial decisions.
+          </p>
+
+          <a
+            href="https://www.instagram.com/reiterhilftdirweiter/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-pill insights-cta insights-cta-desktop"
+          >
+            <span class="cta-label">Explore Instagram</span>
+            <span class="cta-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7" />
+                <path d="M9 7H17V15" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="insights-track" id="insightsTrack">
+          <!-- Reel 1 -->
+          <a href="https://www.instagram.com/reiterhilftdirweiter/" target="_blank" rel="noopener noreferrer" class="insight-card" aria-label="Watch: Investing vs Saving">
+            <img src="assets/insight-1.webp" alt="Investing vs Saving" class="insight-img" width="493" height="798" loading="lazy" decoding="async" />
+            <div class="insight-overlay" aria-hidden="true"></div>
+            <span class="insight-ig" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="insight-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 6.5v11l9-5.5-9-5.5z" />
+              </svg>
+            </span>
+            <h3>Investing vs<br />Saving</h3>
+          </a>
+
+          <!-- Reel 2 -->
+          <a href="https://www.instagram.com/reiterhilftdirweiter/" target="_blank" rel="noopener noreferrer" class="insight-card" aria-label="Watch: How Retirement Planning Works">
+            <img src="assets/insight-2.webp" alt="How Retirement Planning Works" class="insight-img" width="493" height="798" loading="lazy" decoding="async" />
+            <div class="insight-overlay" aria-hidden="true"></div>
+            <span class="insight-ig" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="insight-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 6.5v11l9-5.5-9-5.5z" />
+              </svg>
+            </span>
+            <h3>How Retirement<br />Planning Works</h3>
+          </a>
+
+          <!-- Reel 3 -->
+          <a href="https://www.instagram.com/reiterhilftdirweiter/" target="_blank" rel="noopener noreferrer" class="insight-card" aria-label="Watch: Understanding Insurance">
+            <img src="assets/insight-3.webp" alt="Understanding Insurance" class="insight-img" width="492" height="798" loading="lazy" decoding="async" />
+            <div class="insight-overlay" aria-hidden="true"></div>
+            <span class="insight-ig" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="insight-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 6.5v11l9-5.5-9-5.5z" />
+              </svg>
+            </span>
+            <h3>Understanding<br />Insurance</h3>
+          </a>
+
+          <!-- Reel 4 -->
+          <a href="https://www.instagram.com/reiterhilftdirweiter/" target="_blank" rel="noopener noreferrer" class="insight-card" aria-label="Watch: Is Real Estate Right for You?">
+            <img src="assets/insight-4.webp" alt="Is Real Estate Right for You?" class="insight-img" width="493" height="798" loading="lazy" decoding="async" />
+            <div class="insight-overlay" aria-hidden="true"></div>
+            <span class="insight-ig" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="insight-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 6.5v11l9-5.5-9-5.5z" />
+              </svg>
+            </span>
+            <h3>Is Real Estate<br />Right for You?</h3>
+          </a>
+        </div>
+
+        <a
+          href="https://www.instagram.com/reiterhilftdirweiter/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-pill insights-cta insights-cta-mobile"
+        >
+          <span class="cta-label">Explore Instagram</span>
+          <span class="cta-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7" />
+              <path d="M9 7H17V15" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================================================================
          07. CLIENT TESTIMONIALS (Ivory) — Hidden until real reviews exist
          ================================================================ -->
     <section class="band band-ivory section-pad" id="testimonials" aria-labelledby="testimonials-heading" hidden>
@@ -954,6 +1190,7 @@
   <footer class="band band-navy site-footer" id="contact">
     <div class="container">
       <div class="footer-grid">
+        <!-- Column 01 — Personal Branding -->
         <div class="footer-brand-col">
           <a href="#top" class="brand brand-light" aria-label="Elias Reiter Home">
             <span class="monogram light" aria-hidden="true">
@@ -963,44 +1200,63 @@
             <span class="brand-name light">Elias Reiter</span>
           </a>
           <p class="footer-tagline">
-            Financial Advisor · HORBACH Hannover<br />
-            Making investing, insurance, and retirement planning clear.
+            Personal financial planning in Hannover, Germany.
+          </p>
+          <p class="footer-address">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Rathenaustra%C3%9Fe+13%2F14+30159+Hannover+Germany" target="_blank" rel="noopener noreferrer">
+              Rathenaustraße 13/14, 30159 Hannover ↗
+            </a>
+            <br />
+            <a href="https://www.horbach.de/" target="_blank" rel="noopener noreferrer">HORBACH</a> · <a href="tel:+4915128912106">+49 1512 8912106</a>
           </p>
         </div>
 
+        <!-- Column 02 — Quick Links -->
         <div class="footer-col">
-          <h4>Contact</h4>
+          <h4>Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="mailto:elias.reiter@horbach.de">elias.reiter@horbach.de</a></li>
-            <li><a href="tel:+4915128912106">+49 1512 8912106</a></li>
-            <li><span>Rathenaustraße 13/14<br />30159 Hannover, Germany</span></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Elias</a></li>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About Me</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#who">Who I Help</a></li>
             <li><a href="#process">How It Works</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
+        <!-- Column 03 — Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Investments</a></li>
+            <li><a href="#services">Insurance</a></li>
+            <li><a href="#services">Retirement Planning</a></li>
+            <li><a href="#services">Real Estate</a></li>
+            <li><a href="#services">Financial Planning</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 04 — Connect -->
         <div class="footer-col">
           <h4>Connect</h4>
           <ul class="footer-links">
             <li><a href="https://wa.me/4915128912106" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></li>
-            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
-            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/reiterhilftdirweiter/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+            <li><a href="https://de.linkedin.com/in/elias-reiter-509b49340" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="mailto:elias.reiter@horbach.de">Email</a></li>
+            <li><a href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">Book Appointment ↗</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Elias Reiter · Financial Advisory at HORBACH Hannover</span>
-        <span>Hannover, DE</span>
+        <nav class="footer-legal" aria-label="Legal information">
+          <a href="#impressum">Impressum</a>
+          <a href="#privacy-policy">Privacy Policy</a>
+          <a href="#cookie-settings">Cookie Settings</a>
+          <a href="#regulatory-information">Regulatory Information</a>
+        </nav>
+        <span>© 2026 Elias Reiter</span>
       </div>
     </div>
   </footer>
