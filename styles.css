@@ -2765,14 +2765,14 @@ ul {
     max-width: 450px;
   }
 
-  /* Hannover New Town Hall etching — scales & stays centered on all monitors */
+  /* Hannover New Town Hall etching — zero overlap/cut at every desktop width */
   .hero-desktop-sketch {
     display: block;
     position: absolute;
-    left: 44%;
+    left: 48%;
     bottom: 0;
-    transform: translateX(-30%);
-    width: clamp(220px, 19vw, 275px);
+    transform: translateX(-50%);
+    width: clamp(180px, 15.5vw, 240px);
     height: auto;
     mix-blend-mode: multiply;
     opacity: 0.9;
@@ -2784,8 +2784,8 @@ ul {
   .portrait-stage {
     position: relative;
     margin: 0;
-    width: min(100%, 540px, 68svh);
-    max-width: 560px;
+    width: min(100%, 490px, 64svh);
+    max-width: 510px;
     justify-self: end;
     align-self: end;
     z-index: 2;
