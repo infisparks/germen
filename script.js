@@ -313,7 +313,7 @@
   const audienceDots = document.querySelectorAll('#audienceDots .dot');
 
   if (audienceTrack && audienceDots.length) {
-    const cards = audienceTrack.querySelectorAll('.audience-card');
+    const cards = audienceTrack.querySelectorAll('.who-card, .audience-card');
 
     audienceDots.forEach((dot, idx) => {
       dot.addEventListener('click', () => {
@@ -340,6 +340,9 @@
 
       audienceDots.forEach((dot, idx) => {
         dot.classList.toggle('is-active', idx === activeIndex);
+      });
+      cards.forEach((card, idx) => {
+        card.classList.toggle('is-featured', idx === activeIndex);
       });
     }, { passive: true });
   }

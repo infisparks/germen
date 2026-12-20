@@ -461,53 +461,120 @@
     </section>
 
     <!-- ================================================================
-         04. WHO I HELP (Navy) — Swipeable carousel on mobile + progress dots
+         04. WHO I HELP (Ivory) — 3 Photo Career Cards + Mobile Swipe Carousel
          ================================================================ -->
-    <section class="band band-navy section-pad" id="who" aria-labelledby="who-heading">
+    <section class="band band-ivory section-pad who-v2-section" id="who" aria-labelledby="who-heading">
       <div class="container">
-        <div class="eyebrow-row compact light">
-          <div class="eyebrow-left">
-            <span class="lime-dot" aria-hidden="true"></span>
-            <span>04 — WHO I HELP</span>
+        <div class="who-v2-header">
+          <div>
+            <div class="about-eyebrow">
+              <span class="lime-dash" aria-hidden="true"></span>
+              <span>04 / WHO I HELP</span>
+            </div>
+            <h2 id="who-heading" class="who-v2-heading">
+              Different careers.
+              <span class="who-heading-line-2">
+                <em>Different financial</em>
+                <span class="underline-word">
+                  <em>needs.</em>
+                  <svg class="brush-underline who-underline" viewBox="0 0 180 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M4 15.5C46 4.5 112 3.5 176 11" stroke="#CFE30B" stroke-width="3.6" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </span>
+            </h2>
           </div>
-          <span class="eyebrow-right">TAILORED CONCEPTS</span>
+
+          <p class="who-v2-sub">
+            Financial planning tailored to your profession and stage of life.
+          </p>
         </div>
 
-        <h2 id="who-heading" class="section-heading light">
-          Specialized guidance for <em>your path.</em>
-        </h2>
-
-        <div class="audience-track" id="audienceTrack">
-          <article class="audience-card">
-            <span class="audience-index">01</span>
-            <h3>Teachers</h3>
-            <p>Clear guidance on civil servant benefits (<em>Verbeamtung</em>), private vs. statutory health insurance, and long-term pension security.</p>
+        <div class="who-track" id="audienceTrack">
+          <!-- 1. Medical Professionals (Featured lime outline) -->
+          <article class="who-card is-featured" data-career="Medical Professionals">
+            <img
+              src="assets/who-medical.webp"
+              alt="Smiling female medical professional in a white coat"
+              class="who-card-img"
+              width="768"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="who-card-overlay" aria-hidden="true"></div>
+            <div class="who-card-content">
+              <h3>Medical Professionals</h3>
+              <p class="who-card-desc">From medical training to professional practice, explore financial planning tailored to your career.</p>
+              <a
+                href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20am%20a%20medical%20professional%20and%20would%20like%20to%20learn%20more."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="who-explore-link"
+              >
+                <span>Explore more</span>
+                <span class="who-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
           </article>
 
-          <article class="audience-card">
-            <span class="audience-index">02</span>
-            <h3>Doctors &amp; Medical Professionals</h3>
-            <p>Income protection tailored to clinical careers, liability review, and wealth planning built around demanding schedules.</p>
+          <!-- 2. Teachers & Educators -->
+          <article class="who-card" data-career="Teachers & Educators">
+            <img
+              src="assets/who-teachers.webp"
+              alt="Smiling male teacher in a bright classroom"
+              class="who-card-img"
+              width="768"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="who-card-overlay" aria-hidden="true"></div>
+            <div class="who-card-content">
+              <h3>Teachers &amp; Educators</h3>
+              <a
+                href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20am%20a%20teacher%20and%20would%20like%20to%20learn%20more."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="who-explore-link"
+              >
+                <span>Explore more</span>
+                <span class="who-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
           </article>
 
-          <article class="audience-card">
-            <span class="audience-index">03</span>
-            <h3>Young Professionals</h3>
-            <p>Turn your first full-time salary into momentum—emergency reserves, smart ETF savings, and essential coverage without clutter.</p>
-          </article>
-
-          <article class="audience-card">
-            <span class="audience-index">04</span>
-            <h3>Families</h3>
-            <p>Protect what matters most, balance monthly budgets, and build dedicated savings plans for your children’s future and home goals.</p>
+          <!-- 3. Working Professionals -->
+          <article class="who-card" data-career="Working Professionals">
+            <img
+              src="assets/who-professionals.webp"
+              alt="Woman working on a laptop in a modern office"
+              class="who-card-img"
+              width="768"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="who-card-overlay" aria-hidden="true"></div>
+            <div class="who-card-content">
+              <h3>Working Professionals</h3>
+              <a
+                href="https://wa.me/4915128912106?text=Hello%20Elias%2C%20I%20am%20a%20working%20professional%20and%20would%20like%20to%20learn%20more."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="who-explore-link"
+              >
+                <span>Explore more</span>
+                <span class="who-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
           </article>
         </div>
 
-        <div class="carousel-dots" id="audienceDots" aria-label="Slide indicators">
+        <div class="who-dots" id="audienceDots" aria-label="Slide indicators">
           <button type="button" class="dot is-active" aria-label="Slide 1"></button>
           <button type="button" class="dot" aria-label="Slide 2"></button>
           <button type="button" class="dot" aria-label="Slide 3"></button>
-          <button type="button" class="dot" aria-label="Slide 4"></button>
         </div>
       </div>
     </section>
